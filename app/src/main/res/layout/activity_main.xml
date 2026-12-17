@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_light"
+    android:padding="20dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/card_white"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center"
+            android:text="bKash Manager Pro"
+            android:textColor="@color/text_dark"
+            android:textSize="24sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:gravity="center"
+            android:text="নিরাপদ ক্লাউড ও অফলাইন ডাটাবেজ সিস্টেমে স্বাগতম"
+            android:textColor="@color/text_muted" />
+
+        <Button
+            android:id="@+id/btnUserMode"
+            android:layout_width="match_parent"
+            android:layout_height="54dp"
+            android:layout_marginTop="20dp"
+            android:backgroundTint="@color/magenta_primary"
+            android:text="User Mode (গ্রাহক হিসাব)"
+            android:textColor="@color/card_white" />
+
+        <Button
+            android:id="@+id/btnAdminMode"
+            android:layout_width="match_parent"
+            android:layout_height="54dp"
+            android:layout_marginTop="12dp"
+            android:backgroundTint="@color/navy_admin"
+            android:text="Admin Mode (Firebase Login)"
+            android:textColor="@color/card_white" />
+
+        <LinearLayout
+            android:id="@+id/layoutAdminLogin"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:orientation="vertical"
+            android:visibility="gone">
+
+            <EditText
+                android:id="@+id/etAdminEmail"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:hint="Firebase Admin Email"
+                android:inputType="textEmailAddress" />
+
+            <EditText
+                android:id="@+id/etAdminPassword"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:layout_marginTop="8dp"
+                android:hint="Firebase Password"
+                android:inputType="textPassword" />
+
+            <Button
+                android:id="@+id/btnLoginSubmit"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:layout_marginTop="12dp"
+                android:backgroundTint="@color/navy_admin"
+                android:text="লগইন করুন"
+                android:textColor="@color/card_white" />
+        </LinearLayout>
+    </LinearLayout>
+</ScrollView>
